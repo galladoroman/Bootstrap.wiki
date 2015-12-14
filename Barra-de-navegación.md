@@ -12,9 +12,24 @@
   html,body{
   		height: 1500px
   	}
+
+  	#intro{
+  		background: url(purpalt.png) repeat;
+  		padding:100px 15px 60px;
+  		color:#fff;
+  	}
+  	.texto-claro{
+  		color: #000;
+  		font-size: 0.4em;
+  	}
+  	.tpad{
+  		padding-top: 15px;
+  	}
   	</style>
 </head>
 <body>
+<!--Navegacion:Start-->
+<!-- Fixed-top deja el menu arriba-->
 <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
 	<div class="navbar-header">
 		<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
@@ -52,12 +67,25 @@
 		</ul>
 	</div>
 </nav>	
-
-
-	<div class="container-fluid">
-	  <h1>My First Bootstrap Page</h1>
-	  <p>This is some text.</p> 
+<!--Fin Navegacion-->
+<!--Intro:Start-->
+<div id="intro">
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-3">
+				<img class="img-responsive tpad" src="moveMe.png">
+			</div>
+			<div class="col-xs-9">
+					<h1>Muevete <span class="texto-claro">tu compañía</span></h1>
+					<p class="lead">Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. Lorem Ipsum ha sido el texto de relleno estándar de las industrias desde el año 1500, cuando un impresor (N. del T. persona que se dedica a la imprenta) desconocido usó una galería de textos y los mezcló de tal manera que logró hacer un libro de textos especimen. No sólo sobrevivió 500 años, sino que tambien ingresó como texto de relleno en documentos electrónicos, quedando esencialmente igual al original. Fue popularizado en los 60s con la creación de las hojas "Letraset", las cuales contenian pasajes de Lorem Ipsum, y más recientemente con software de autoedición, como por ejemplo Aldus PageMaker, el cual incluye versiones de Lorem Ipsum.
+					</p>
+			</div>
+		</div>
 	</div>
+</div>
+<!--Fin de intro-->
+
+	
 
 </body>
 </html>
