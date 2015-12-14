@@ -17,6 +17,7 @@
   		background: url(purpalt.png) repeat;
   		padding:100px 15px 60px;
   		color:#fff;
+  		
   	}
   	.texto-claro{
   		color: #000;
@@ -24,6 +25,12 @@
   	}
   	.tpad{
   		padding-top: 15px;
+  	}
+
+  	#final{
+  		position: fixed;
+		bottom: 0px;
+
   	}
   	</style>
 </head>
@@ -84,8 +91,29 @@
 	</div>
 </div>
 <!--Fin de intro-->
-
-	
+<!--Inicio pie de página-->
+<div id="final">
+<div class="container">
+	<div class="row">
+		<div class="col-xs-4">
+			<h3>Pepelandia, S.A.</h3>
+			<h3>Camino del fondo, 9</h3>
+			<h3>46001 Siberia ( URSS )</h3>
+		</div>
+		<div class="col-xs-4">
+			<img class="img-responsive" src="http://3.bp.blogspot.com/-afoS8Ah8yX0/T6GLIeXuOSI/AAAAAAAABn0/90slsaDA3vk/s1600/siberia06B.jpg">
+		</div>
+		<div class="col-xs-4 text-center">
+			<ul>
+			<li class="active"><a href="index.html">Inicio</a></li>
+			<li><a href="blog.html">Blog</a></li>
+			<li><a href="clientes.html">Clientes</a></li>
+			<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+</div>
 
 </body>
 </html>
