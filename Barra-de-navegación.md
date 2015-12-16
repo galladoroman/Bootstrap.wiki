@@ -66,6 +66,17 @@
   		padding: 40px 10px 0 10px;
   	}
 
+  	.ftr{
+  		background: url(assets/img/shattered.png);
+  		padding: 80px 0 60px 0;
+  	}
+  	.ftr address, .ftr a, .ftr p{
+  		color:#fff;
+  	}
+  	.ft_space{
+  		padding: 0 10px;
+  	}
+
   	</style>
 </head>
 <body>
@@ -179,6 +190,8 @@ Fin de pié de página-->
 
 <!--Marketing: End-->
 
+<!-- Panel info:Start -->
+
 <div class="info">
 	<div class="container">
 		<div class="row">
@@ -193,7 +206,13 @@ Fin de pié de página-->
 				<div class="tab-content">
 
 					<div class="tab-pane fade in active" id="android">
-						<p>Android</p>
+						<p>Android<span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+						<span class="glyphicon glyphicon-star" aria-hidden="true"></span>
+						<span class="glyphicon glyphicon-star" aria-hidden="true"></span>
+						<span class="glyphicon glyphicon-star" aria-hidden="true"></span>
+						<span class="glyphicon glyphicon-star" aria-hidden="true"></span>
+						<span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span>
+						</p>
 					</div>
 					<div class="tab-pane fade in" id="bb">
 						<p>Blackberry<img src="assets/img/black.png" class="pull-right" alt=""></p>
@@ -218,6 +237,35 @@ Fin de pié de página-->
 		</div>
 	</div>
 </div>
+
+<!-- Panel info:Out -->
+
+<!-- footer Ponemos unos textos con iconos a la izquierda y una imagen a la derecha  Pull-right y pull-left-->
+<div class="ftr">
+	<div class="container">
+		<div class="row">
+			<footer>
+				<div class="pull-left ft_space">
+					<address>
+						<h3>Tame</h3>
+						<span class="glyphicon glyphicon-home" aria-hidden="true"></span>  Rue del Percebe, 13<br>
+						Congo Belga<br>
+						<span class="glyphicon glyphicon-envelope" aria-hidden="true"></span><a href="mailto:Tame@formación.com">   Tame@formación.com</a><br>
+						<span class="glyphicon glyphicon-phone-alt" aria-hidden="true"></span><a href="tel:696135894">   696135894</a><br>
+
+					</address>
+				</div>
+
+				<div class="pull-right ft_space">
+					<img src="assets/img/moveMe.png" alt="" class="image-responsive">
+					<p>&copy; Mi copyright 2015 - 2016</p>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+</div>
+
 </body>
 </html>
 ```
