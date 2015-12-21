@@ -128,9 +128,39 @@
 </div>
 
 <!--Contenido: start-->
-<div class="container">
+<div class="container padded">
 	<div class="row">
+		<div class="col-lg-12"><h2>CUATRO MODOS</h2><hr></div>
+
+	</div>
+	<div class="row">
+		<div class="col-sm-6 col-md-3">
+			<img src="./assets/img/speed.jpg" alt="" class="img-circle img-responsive">
+			<h3>Velocidad</h3>
+			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta eaque quaerat dolor laborum error, deleniti minus, et ut, ex inventore officia repellat dolorem laudantium ipsum vero ab! Quod, non excepturi!. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus eveniet architecto sunt, qui id, amet nisi autem repellendus animi, voluptas nostrum temporibus. Deserunt quas nesciunt eius temporibus. Unde, repudiandae perferendis.</p>
+			<p><a href="#" class="btn btn-default">Ver detalles &raquo;</a></p>
+		</div>
+		<div class="col-sm-6 col-md-3">
+			<img src="./assets/img/eco.jpg" alt="" class="img-circle img-responsive">
+			<h3>Velocidad</h3>
+			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta eaque quaerat dolor laborum error, deleniti minus, et ut, ex inventore officia repellat dolorem laudantium ipsum vero ab! Quod, non excepturi!</p>
+			<p><a href="#" class="btn btn-default">Ver detalles &raquo;</a></p>
+		</div>
+
+		<div class="clearfix hidden-md hidden-lg"></div>
 		
+		<div class="col-sm-6 col-md-3">
+			<img src="./assets/img/scenic.jpg" alt="" class="img-circle img-responsive">
+			<h3>Velocidad</h3>
+			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta eaque quaerat dolor laborum error, deleniti minus, et ut, ex inventore officia repellat dolorem laudantium ipsum vero ab! Quod, non excepturi!</p>
+			<p><a href="#" class="btn btn-default">Ver detalles &raquo;</a></p>
+		</div>
+		<div class="col-sm-6 col-md-3">
+			<img src="./assets/img/safety.jpg" alt="" class="img-circle img-responsive">
+			<h3>Velocidad</h3>
+			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta eaque quaerat dolor laborum error, deleniti minus, et ut, ex inventore officia repellat dolorem laudantium ipsum vero ab! Quod, non excepturi!</p>
+			<p><a href="#" class="btn btn-default">Ver detalles &raquo;</a></p>
+		</div>
 	</div>
 </div>
 <!--Contenido: End-->
@@ -286,8 +316,7 @@ html, body{
 
   	hr{
   		border-top:1px solid #c9c9c9;
-  		width: 210px;
-  		text-align: left;
+  			text-align: left;
   	}
 
   	.info{
@@ -342,6 +371,10 @@ html, body{
     .carousel-inner > .item{
       height: 700px;}
     }
+   
+
+   .padded{
+    padding: 100px 15px;
    }
 
 ```
