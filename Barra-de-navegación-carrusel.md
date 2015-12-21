@@ -7,6 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link href='https://fonts.googleapis.com/css?family=Lato:300,400' rel='stylesheet' type='text/css'>
   <link href='https://fonts.googleapis.com/css?family=Abel' rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
   <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
   <link rel="stylesheet" href="./assets/styles/bootstrap.css">
@@ -60,6 +61,11 @@
 
 
 <div id="myCarousel" class="carousel slide">
+	<ol class="carousel-indicators"><!--Esto son los puntos del carrusel-->
+		<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+		<li data-target="#myCarousel" data-slide-to="1"></li>
+		<li data-target="#myCarousel" data-slide-to="2"></li>
+	</ol>
 	<div class="carousel-inner">
 		<div class="item active">
 			<img src="./assets/img/slide1.jpg" alt="">
@@ -93,8 +99,14 @@
 				</div>
 			</div>
 		</div>
-
 	</div>
+
+		<a class="left carousel-control" href="#myCarousel" data-slide="prev"><span class="glyphicon glyphicon-chevron-left"></span></a> <!--#myCarousel está referenciando a id="myCarousel de más arriba"-->
+
+		<a class="right carousel-control" href="#myCarousel" data-slide="next"><span class="glyphicon glyphicon-chevron-right"></span></a> 
+
+		 
+
 </div>
 
 <!--Carrusel: End-->
@@ -227,7 +239,6 @@
 </script>
 </body>
 </html>
-
 ****Hoja de estilos
 
 html, body{
