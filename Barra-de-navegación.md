@@ -5,79 +5,12 @@
   <title>Navegación por menús</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+  <link href='https://fonts.googleapis.com/css?family=Lato:300,400' rel='stylesheet' type='text/css'>
+  <link href='https://fonts.googleapis.com/css?family=Abel' rel='stylesheet' type='text/css'>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
   <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
-  <style type="text/css">
-  html,body{
-  		height: 1500px
-  	}
-
-  	#intro{
-  		background: url(assets/img/purpalt.png) repeat;
-  		padding:100px 15px 60px;
-  		color:#fff;
-  		
-  	}
-  	.texto-claro{
-  		color: #000;
-  		font-size: 0.4em;
-  	}
-  	.tpad{
-  		padding-top: 15px;
-  	}
-
-  	#final{
-  		position: fixed;
-		bottom: 0px;
-  	}
-
-  	#nopuntos{
-  		list-style-type: none;
-  	}
-
-  	.marketing{
-  		background-color: #e9e6df;
-  	}
-
-  	hr{
-  		border-top:1px solid #c9c9c9;
-  		width: 210px;
-  		text-align: left;
-  	}
-
-  	.info{
-  		background: #ffa753 url(assets/img/skyline.png) repeat-x bottom;
-  		padding: 180px 0;
-  		
-  	}
-  	.info small {
-  		color: #eeefe9;
-  	}
-
-  	.info a{
-  		color: #fff;
-  	}
-
-  	.info a:hover{
-  		color: #333;
-  	}
-  	.tab-pane{
-  		padding: 40px 10px 0 10px;
-  	}
-
-  	.ftr{
-  		background: url(assets/img/shattered.png);
-  		padding: 80px 0 60px 0;
-  	}
-  	.ftr address, .ftr a, .ftr p{
-  		color:#fff;
-  	}
-  	.ft_space{
-  		padding: 0 10px;
-  	}
-
-  	</style>
+  <link rel="stylesheet" href="./assets/styles/bootstrap.css">
+  <link rel="stylesheet" href="./assets/styles/estilo.css">
 </head>
 <body>
 <!--Navegacion:Start-->
@@ -122,6 +55,50 @@
 	</div>
 </nav>	
 <!--Fin Navegacion-->
+
+<!--Carrusel:Start-->
+
+
+<div id="myCarousel" class="carousel slide">
+	<div class="carousel-inner">
+		<div class="item active">
+			<img src="./assets/img/slide1.jpg" alt="">
+			<div class="container active">
+				<div class="carousel-caption">
+					<h1>MUÉVEME</h1>
+					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam eligendi laborum animi provident quaerat dolorem, magni tempore, unde porro facere asperiores enim sed soluta neque cum voluptas maxime quasi autem!</p>
+					<p><a href="" class="btn btn-primary btn-large"> entra hoy</a></p>
+				</div>
+			</div>
+		</div>
+
+		<div class="item">
+			<img src="./assets/img/slide2.jpg" alt="">
+			<div class="container active">
+				<div class="carousel-caption">
+					<h1>MUÉVEME</h1>
+					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam eligendi laborum animi provident quaerat dolorem, magni tempore, unde porro facere asperiores enim sed soluta neque cum voluptas maxime quasi autem!</p>
+					<p><a href="" class="btn btn-primary btn-large"> entra hoy</a></p>
+				</div>
+			</div>
+		</div>
+
+		<div class="item">
+			<img src="./assets/img/slide3.jpg" alt="">
+			<div class="container active">
+				<div class="carousel-caption">
+					<h1>MUÉVEME</h1>
+					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam eligendi laborum animi provident quaerat dolorem, magni tempore, unde porro facere asperiores enim sed soluta neque cum voluptas maxime quasi autem!</p>
+					<p><a href="" class="btn btn-primary btn-large"> entra hoy</a></p>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+<!--Carrusel: End-->
+
 <!--Intro:Start-->
 <div id="intro">
 	<div class="container">
@@ -137,31 +114,6 @@
 		</div>
 	</div>
 </div>
-<!--Fin de intro-->
-<!--Inicio pie de página
-<div id="final">
-<div class="container">
-	<div class="row">
-		<div class="col-xs-4">
-			<h3>Pepelandia, S.A.</h3>
-			<h3>Camino del fondo, 9</h3>
-			<h3>46001 Siberia ( URSS )</h3>
-		</div>
-		<div class="col-xs-4">
-			<img class="img-responsive" src="http://3.bp.blogspot.com/-afoS8Ah8yX0/T6GLIeXuOSI/AAAAAAAABn0/90slsaDA3vk/s1600/siberia06B.jpg">
-		</div>
-		<div class="col-xs-4 text-center">
-			<ul id="nopuntos">
-			<li class="active"><a href="index.html">Inicio</a></li>
-			<li><a href="blog.html">Blog</a></li>
-			<li><a href="clientes.html">Clientes</a></li>
-			<li><a href="contacto.html">Contacto</a></li>
-			</ul>
-		</div>
-	</div>
-</div>
-</div>
-Fin de pié de página-->
 
 <!--Contenido: start-->
 <div class="container">
@@ -258,7 +210,7 @@ Fin de pié de página-->
 
 				<div class="pull-right ft_space">
 					<img src="assets/img/moveMe.png" alt="" class="image-responsive">
-					<p>&copy; Mi copyright 2015 - 2016</p>
+					<p>&copy; Mi <b>copyright</b> 2015 - 2016</p>
 				</div>
 			</footer>
 		</div>
@@ -266,6 +218,119 @@ Fin de pié de página-->
 
 </div>
 
+<script>
+	$(function(){
+		$('.carousel').carousel({
+			interval: 2000
+		})
+	})
+</script>
 </body>
 </html>
+
+****Hoja de estilos
+
+html, body{
+  		font-family: 'lato', sans-serif;
+  		font-weight: 300;
+  		font-size: 16px;
+  		line-height: 1.7;
+  		background-color: #eeefe9;
+  	}
+
+  	h1, h2, h3, h4{
+  		font-family: 'Abel', sans-serif;
+  	}
+
+  	b, strong{
+  		font-weight: 400; 
+  	}
+
+  	#intro{
+  		background: url(../img/purpalt.png) repeat;
+  		padding:100px 15px 60px;
+  		color:#fff;
+  		
+  	}
+  	.texto-claro{
+  		color: #000;
+  		font-size: 0.4em;
+  	}
+  	.tpad{
+  		padding-top: 15px;
+  	}
+
+  	#final{
+  		position: fixed;
+		bottom: 0px;
+  	}
+
+  	#nopuntos{
+  		list-style-type: none;
+  	}
+
+  	.marketing{
+  		background-color: #e9e6df;
+  	}
+
+  	hr{
+  		border-top:1px solid #c9c9c9;
+  		width: 210px;
+  		text-align: left;
+  	}
+
+  	.info{
+  		background: #ffa753 url(../img/skyline.png) repeat-x bottom;
+  		padding: 180px 0;
+  		
+  	}
+  	.info small {
+  		color: #eeefe9;
+  	}
+
+  	.info a{
+  		color: #fff;
+  	}
+
+  	.info a:hover{
+  		color: #333;
+  	}
+  	.tab-pane{
+  		padding: 40px 10px 0 10px;
+  	}
+
+  	.ftr{
+  		background: url(../img/shattered.png);
+  		padding: 80px 0 60px 0;
+  	}
+  	.ftr address, .ftr a, .ftr p{
+  		color:#fff;
+  	}
+  	.ft_space{
+  		padding: 0 10px;
+  	}
+
+  .carousel-caption{
+    z-index: 10;
+  }
+
+  .carousel-inner > .item > img{  /*Le damos una posición absoluta en el eje item, con un top
+    un ancho mínimo y una altura auto*/
+    position: absolute;
+    top: 50px;
+    left: 0;
+    min-width: 100%;
+    height: auto;
+    }
+
+   .carousel-inner > .item{ /*Le damos una altura para que se ppuedan ver las fotos*/
+    height: 500px;
+   } 
+
+   @media(min-width: 768px){
+    .carousel-inner > .item{
+      height: 700px;}
+    }
+   }
+
 ```
