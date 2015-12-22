@@ -131,10 +131,48 @@
 				<h3 class="tpad">Buscar</h3>
 				<div class="input-group input-group-lg tpad">
 					<span class="input-group-addon glyphicon glyphicon-search"></span><!--Input-group-addon dice que es un añadido ( la lupa)-->
-					<input type="text" class="form-control input-lg" placeholer="Buscar">
+					<input type="text" class="form-control input-lg" placeholder="Buscar">
 					<span class="input-group-btn">
 						<button class="btn btn-default" type="button">Ir</button>
 					</span>
+				</div>
+
+				<div class="input-group input-group-lg tpad">
+					<span class="input-group-addon glyphicon glyphicon-user"></span><!--Input-group-addon dice que es un añadido ( la lupa)-->
+					<input type="text" class="form-control input-lg" placeholder="nombre">
+					
+				</div>
+				
+				<div class="input-group input-group-lg tpad">
+					<!--Input-group-addon dice que es un añadido ( la lupa)-->
+					<input type="text" class="form-control input-lg" placeholder="Donación">
+					<span class="input-group-addon glyphicon glyphicon-eur"></span>
+					
+				</div>
+
+			</section>
+
+			<section>
+				<div class="list-group tpad">
+					<a href="#" class="list-group-item active"><span class="badge">14</span>Todos</a>
+					<a href="#" class="list-group-item"><span class="badge">3</span>Velocidad</a>
+					<a href="#" class="list-group-item"><span class="badge">12</span>Ecológico</a>
+					<a href="#" class="list-group-item"><span class="badge">23</span>Escena</a>
+					<a href="#" class="list-group-item"><span class="badge">5</span>Seguridad</a>
+					<a href="#" class="list-group-item"><span class="badge">7</span>Novedades</a>
+				</div>
+			</section>
+
+			<section>
+				<h3 class="tpad">Últimos tweets</h3>
+				<div class="media tpad">
+					<a href="#" class="pull-left">
+						<img src="./assets/img/user.jpg" class="media-object" alt="">
+					</a>
+					<div class="media-body">
+						<h4 class="media-heading">@antonio</h4>
+						<p class="bpad">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem mollitia suscipit, ducimus debitis laboriosam error molestiae. Corporis, velit fugit quis hic vero quia ad explicabo, non cupiditate, accusantium unde aut.</p>
+					</div>
 				</div>
 			</section>
 			
