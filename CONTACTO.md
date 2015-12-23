@@ -100,13 +100,46 @@
 				</div>
 				<div class="form-group">
 					<div class="col-lg-offset-2 col-lg-10">
-						<a href="" class="btn btn-default btn-lg">Enviar</a>
+						<a href='#modal-id' data-toggle="modal" class="btn btn-default btn-lg">Botón abre ventana modal</a>
 					</div>
 				</div>
 			</form>
 		</div>
+		
+	<!-- <a class="btn btn-primary" data-toggle="modal" href='#modal-id'>Trigger modal</a> -->
+	<div class="modal fade" id="modal-id">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<h4 class="modal-title">Modal title</h4>
+				</div>
+				<div class="modal-body">
+					
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+					<a href="index.html" class="btn btn-primary btn-lg">Enviar</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+
+
 
 		<div class="col-sm-4">
+			<img src="./assets/img/office.jpg" class="img-responsive img-circle" alt="">
+			<hr>
+			<address>
+						<h3>Tame</h3>
+						<span class="glyphicon glyphicon-home" aria-hidden="true"></span>  Rue del Percebe, 13 Congo Belga
+						<br>
+						<span class="glyphicon glyphicon-envelope" aria-hidden="true"></span><a href="mailto:Tame@formación.com">   Tame@formación.com</a><br>
+						<span class="glyphicon glyphicon-phone-alt" aria-hidden="true"></span><a href="tel:696135894">   696135894</a><br>
+
+			</address>
 			
 		</div>
 	</div>
@@ -356,5 +389,4 @@ html, body{
    /* Blog:Fin */
 
    
-
 ```
