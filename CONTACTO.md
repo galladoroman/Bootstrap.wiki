@@ -217,4 +217,144 @@
 </script>
 </body>
 </html>
+
+Página estilos
+html, body{
+  		font-family: 'lato', sans-serif;
+  		font-weight: 300;
+  		font-size: 16px;
+  		line-height: 1.7;
+  		background-color: #eeefe9;
+  	}
+
+  	h1, h2, h3, h4{
+  		font-family: 'Abel', sans-serif;
+  	}
+
+  	b, strong{
+  		font-weight: 400; 
+  	}
+
+  	#intro{
+  		background: url(../img/purpalt.png) repeat;
+  		padding:100px 15px 60px;
+  		color:#fff;
+  		
+  	}
+  	.texto-claro{
+  		color: #000;
+  		font-size: 0.4em;
+  	}
+  	.tpad{
+  		padding-top: 15px;
+  	}
+
+  	#final{
+  		position: fixed;
+		bottom: 0px;
+  	}
+
+  	#nopuntos{
+  		list-style-type: none;
+  	}
+
+  	.marketing{
+  		background-color: #e9e6df;
+  	}
+
+  	hr{
+  		border-top: 1px solid #c9c9c9;
+  			text-align: left;
+  	}
+
+  	.info{
+  		background: #ffa753 url(../img/skyline.png) repeat-x bottom;
+  		padding: 180px 0;
+  		
+  	}
+  	.info small {
+  		color: #eeefe9;
+  	}
+
+  	.info a{
+  		color: #fff;
+  	}
+
+  	.info a:hover{
+  		color: #333;
+  	}
+  	.tab-pane{
+  		padding: 40px 10px 0 10px;
+  	}
+
+  	.ftr{
+  		background: url(../img/shattered.png);
+  		padding: 80px 0 60px 0;
+  	}
+  	.ftr address, .ftr a, .ftr p{
+  		color:#fff;
+  	}
+  	.ft_space{
+  		padding: 0 10px;
+  	}
+
+    /* CARRUSEL:INICIO */
+
+  .carousel-caption{
+    z-index: 10;
+  }
+
+  .carousel-inner > .item > img{  /*Le damos una posición absoluta en el eje item, con un top
+    un ancho mínimo y una altura auto*/
+    position: absolute;
+    top: 50px;
+    left: 0;
+    min-width: 100%;
+    height: auto;
+    }
+
+   .carousel-inner > .item{ /*Le damos una altura para que se ppuedan ver las fotos*/
+    height: 500px;
+   } 
+  
+/* Mapa:Inicio */
+    .map{
+      height: 350px;
+      width: 100%;
+    }
+
+ /*Mapa:Fin*/
+    
+   @media(min-width: 768px){ 
+    .carousel-inner > .item{
+      height: 700px;
+    }
+    .map{
+      height: 500px;
+      }        
+    }
+   
+  /* CARRUSEL:FIN */
+   .padded{
+    padding: 100px 15px;
+   }
+
+   /* Blog:Inicio */
+
+   .sidebar{
+    background-color: #e9e6df;
+   }
+
+   .blog h1 a{
+    color: #4b8575;
+   }
+
+   .blog p a{
+    color: #ed7337;
+   }
+
+   /* Blog:Fin */
+
+   
+
 ```
